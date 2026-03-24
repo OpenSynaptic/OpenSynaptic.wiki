@@ -18,7 +18,7 @@
 
 ---
 
-## 📖 Key Features
+## Key Features
 
 - **2-N-2 Protocol Stack** — Standardize → Compress → Fuse → Dispatch
 - **Dual Core** — Python (pycore) + Rust (rscore), switch at runtime

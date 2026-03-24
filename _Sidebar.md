@@ -37,3 +37,5 @@
 ## Support
 - [GitHub Issues](https://github.com/OpenSynaptic/OpenSynaptic/issues)
 - [Discussions](https://github.com/OpenSynaptic/OpenSynaptic/discussions)
+
+---

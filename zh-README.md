@@ -9,8 +9,8 @@ language: zh
 使用此页面作为存储库文档的主要入口点。
 
 **快照日期**: 2026-04-04（本地工作区）  
-**多语言支持**: [English](README) | [中文](README)  
-**docs/ 下的总文档**: 滚动更新；详见 [INDEX.md](INDEX)
+**多语言支持**: [English](zh-README) | [中文](zh-README)  
+**docs/ 下的总文档**: 滚动更新；详见 [INDEX.md](zh-INDEX)
 
 ---
 
@@ -23,45 +23,45 @@ language: zh
 4. 首次运行时的本地恢复行为：[../README.md#first-run-native-auto-repair](README#first-run-native-auto-repair)
 
 ### 从这里开始
-1. [../README.md](README) - 项目概述和安装说明。
-2. [ARCHITECTURE.md](ARCHITECTURE) - 系统架构和管道。
+1. [../README.md](zh-README) - 项目概述和安装说明。
+2. [ARCHITECTURE.md](zh-ARCHITECTURE) - 系统架构和管道。
 3. [plugins/PLUGIN_STARTER_KIT.md](PLUGIN_STARTER_KIT) - 插件启动工作流。
 
 ### 核心参考
 
 **架构和设计**
-- [ARCHITECTURE.md](ARCHITECTURE) - 系统架构、2-N-2 管道、融合引擎
-- [architecture/](architecture-) - 详细的架构分析
+- [ARCHITECTURE.md](zh-ARCHITECTURE) - 系统架构、2-N-2 管道、融合引擎
+- [architecture/](zh-architecture-) - 详细的架构分析
 
 **API 和配置**
-- [API.md](API) - API 概览
-- [CORE_API.md](CORE_API) - Python 核心 API  
-- [CONFIG_SCHEMA.md](CONFIG_SCHEMA) - 配置参考
-- [api/](api-) - API 详细文档
+- [API.md](zh-API) - API 概览
+- [CORE_API.md](zh-CORE_API) - Python 核心 API  
+- [CONFIG_SCHEMA.md](zh-CONFIG_SCHEMA) - 配置参考
+- [api/](zh-api-) - API 详细文档
 
 **Python 和 Rust 集成**
-- [PYCORE_RUST_API.md](PYCORE_RUST_API) - Pycore 与 Rust 接口
-- [RSCORE_API.md](RSCORE_API) - Rust 核心 API
+- [PYCORE_RUST_API.md](zh-PYCORE_RUST_API) - Pycore 与 Rust 接口
+- [RSCORE_API.md](zh-RSCORE_API) - Rust 核心 API
 
 ### 插件和功能
 
 **插件开发**
 - [PLUGIN_DEVELOPMENT_SPECIFICATION.md](PLUGIN_DEVELOPMENT_SPECIFICATION) - 插件规范
 - [PLUGIN_STARTER_KIT.md](PLUGIN_STARTER_KIT) - 插件快速开始
-- [plugins/](plugins-) - 更多插件资源
+- [plugins/](zh-plugins-) - 更多插件资源
 
 **功能参考**
-- [TRANSPORTER_PLUGIN.md](TRANSPORTER_PLUGIN) - 传输插件指南
-- [ID_LEASE_SYSTEM.md](ID_LEASE_SYSTEM) - ID 租赁系统  
-- [ID_LEASE_CONFIG_REFERENCE.md](ID_LEASE_CONFIG_REFERENCE) - ID 租赁配置参考
+- [TRANSPORTER_PLUGIN.md](zh-TRANSPORTER_PLUGIN) - 传输插件指南
+- [ID_LEASE_SYSTEM.md](zh-ID_LEASE_SYSTEM) - ID 租赁系统  
+- [ID_LEASE_CONFIG_REFERENCE.md](zh-ID_LEASE_CONFIG_REFERENCE) - ID 租赁配置参考
 
 ---
 
 ## 语言支持
 
 本文档支持以下语言：
-- **[English (英文)](README)** - 原始英文文档
-- **[中文 (Chinese)](README)** - 简体中文翻译
+- **[English (英文)](zh-README)** - 原始英文文档
+- **[中文 (Chinese)](zh-README)** - 简体中文翻译
 
 ## 贡献文档翻译
 
@@ -86,13 +86,13 @@ language: zh
 ## 常见问题解答
 
 ### Q: 如何选择 Python 核心和 Rust 核心？
-A: 使用环境变量 `OPENSYNAPTIC_CORE=rscore` 切换到 Rust 核心，或在 Config.json 中设置 `engine_settings.core_backend`。详见 [CONFIG_SCHEMA.md](CONFIG_SCHEMA)。
+A: 使用环境变量 `OPENSYNAPTIC_CORE=rscore` 切换到 Rust 核心，或在 Config.json 中设置 `engine_settings.core_backend`。详见 [CONFIG_SCHEMA.md](zh-CONFIG_SCHEMA)。
 
 ### Q: 如何创建自定义传输驱动程序？
-A: 按照 [TRANSPORTER_PLUGIN.md](TRANSPORTER_PLUGIN) 中的指南创建新驱动程序。
+A: 按照 [TRANSPORTER_PLUGIN.md](zh-TRANSPORTER_PLUGIN) 中的指南创建新驱动程序。
 
 ### Q: 支持哪些平台？
-A: Windows、Linux、macOS 均支持。详见主 [README.md](README)。
+A: Windows、Linux、macOS 均支持。详见主 [README.md](zh-README)。
 
 ---
 

@@ -6,7 +6,7 @@ language: zh
 
 # ID 租赁和自适应速率策略系统
 
-**语言**: [English](ID_LEASE_SYSTEM) | [中文](ID_LEASE_SYSTEM)
+**语言**: [English](zh-ID_LEASE_SYSTEM) | [中文](zh-ID_LEASE_SYSTEM)
 
 ## 概述
 
@@ -305,5 +305,5 @@ A: 设置 `ultra_force_release` 为 `true` 并暂时提高 `ultra_rate_threshold
 
 ---
 
-**语言**: [English](ID_LEASE_SYSTEM) | [中文](ID_LEASE_SYSTEM)  
+**语言**: [English](zh-ID_LEASE_SYSTEM) | [中文](zh-ID_LEASE_SYSTEM)  
 **最后更新**: 2026-04-04

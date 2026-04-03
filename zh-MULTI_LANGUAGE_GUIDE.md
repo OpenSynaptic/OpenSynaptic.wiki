@@ -6,7 +6,7 @@ language: zh
 
 # 多语言文档指南
 
-**语言**: [English (英文)](MULTI_LANGUAGE_GUIDE) | [简体中文](MULTI_LANGUAGE_GUIDE)  
+**语言**: [English (英文)](zh-MULTI_LANGUAGE_GUIDE) | [简体中文](zh-MULTI_LANGUAGE_GUIDE)  
 **最后更新**: 2026-04-04
 
 本指南说明 OpenSynaptic 文档如何在 GitHub Pages 上支持多种语言。
@@ -123,7 +123,7 @@ language: zh
 - 翻译页面标题和所有内容
 - 保持与原文相同的 markdown 结构
 - 更新所有内部链接路径：
-  - 在 `/zh/` 文件中将 `[链接](README)` 改为 `[链接](README)`（同目录）
+  - 在 `/zh/` 文件中将 `[链接](zh-README)` 改为 `[链接](zh-README)`（同目录）
   - 对跨语言链接使用正确的相对路径
 
 ### 第 4 步：添加语言切换链接
@@ -395,7 +395,7 @@ cp docs/README.md docs/es/README.md
 - [Jekyll 文档](https://jekyllrb.com/)
 - [GitHub Pages 指南](https://docs.github.com/en/pages)
 - [Markdown 指南](https://www.markdownguide.org/)
-- [OpenSynaptic 主文档](README)
+- [OpenSynaptic 主文档](zh-README)
 
 ---
 
@@ -412,4 +412,4 @@ cp docs/README.md docs/es/README.md
 
 **最后更新**: 2026-04-04  
 **由以下机构维护**: OpenSynaptic 社区  
-**语言**: [English (英文)](MULTI_LANGUAGE_GUIDE) | [简体中文](MULTI_LANGUAGE_GUIDE)
+**语言**: [English (英文)](zh-MULTI_LANGUAGE_GUIDE) | [简体中文](zh-MULTI_LANGUAGE_GUIDE)

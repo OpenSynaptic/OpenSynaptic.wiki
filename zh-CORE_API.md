@@ -6,14 +6,14 @@ language: zh
 
 # 核心 API 指南
 
-**语言**: [English](CORE_API) | [中文](CORE_API)
+**语言**: [English](zh-CORE_API) | [中文](zh-CORE_API)
 
 本文档描述硬切换核心 API。
 
 > **另见**：
-> - [`API.md`](API) - 完整的公共 API 参考（包括服务和插件）
-> - [English ARCHITECTURE.md](ARCHITECTURE) - 架构详解
-> - [English RSCORE_API.md](RSCORE_API) - Rust 核心 API
+> - [`API.md`](zh-API) - 完整的公共 API 参考（包括服务和插件）
+> - [English ARCHITECTURE.md](zh-ARCHITECTURE) - 架构详解
+> - [English RSCORE_API.md](zh-RSCORE_API) - Rust 核心 API
 
 ---
 
@@ -190,5 +190,5 @@ OpenSynaptic = manager.get_symbol('OpenSynaptic')
 
 ---
 
-**语言**: [English](CORE_API) | [中文](CORE_API)  
+**语言**: [English](zh-CORE_API) | [中文](zh-CORE_API)  
 **最后更新**: 2026-04-04

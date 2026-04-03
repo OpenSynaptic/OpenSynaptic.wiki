@@ -36,44 +36,44 @@ os-node native-build
 
 ### 新开发者
 - 快速入门 -> [plugins/PLUGIN_STARTER_KIT.md](plugins-PLUGIN_STARTER_KIT)
-- 理解架构 -> [ARCHITECTURE.md](ARCHITECTURE)
+- 理解架构 -> [ARCHITECTURE.md](zh-ARCHITECTURE)
 - 构建第一个插件 -> [plugins/PLUGIN_DEVELOPMENT_SPECIFICATION.md](plugins-PLUGIN_DEVELOPMENT_SPECIFICATION)
 
 ### 插件开发者
-- 开发规范 -> [plugins/PLUGIN_DEVELOPMENT_SPECIFICATION_2026.md](plugins-PLUGIN_DEVELOPMENT_SPECIFICATION_2026)
-- 快速参考 -> [plugins/PLUGIN_QUICK_REFERENCE_2026.md](plugins-PLUGIN_QUICK_REFERENCE_2026)
-- 传输器集成 -> [TRANSPORTER_PLUGIN.md](TRANSPORTER_PLUGIN)
-- 实用代码示例 -> [plugins/PLUGIN_HIJACKING_PRACTICAL_CODE.md](plugins-PLUGIN_HIJACKING_PRACTICAL_CODE)
+- 开发规范 -> [plugins/PLUGIN_DEVELOPMENT_SPECIFICATION_2026.md](zh-plugins-PLUGIN_DEVELOPMENT_SPECIFICATION_2026)
+- 快速参考 -> [plugins/PLUGIN_QUICK_REFERENCE_2026.md](zh-plugins-PLUGIN_QUICK_REFERENCE_2026)
+- 传输器集成 -> [TRANSPORTER_PLUGIN.md](zh-TRANSPORTER_PLUGIN)
+- 实用代码示例 -> [plugins/PLUGIN_HIJACKING_PRACTICAL_CODE.md](zh-plugins-PLUGIN_HIJACKING_PRACTICAL_CODE)
 
 ### API 集成者
-- API 概览 -> [API.md](API)
-- 显示 API 指南 -> [guides/DISPLAY_API_GUIDE.md](guides-DISPLAY_API_GUIDE)
-- 显示 API 快速开始 -> [guides/DISPLAY_API_QUICKSTART.md](guides-DISPLAY_API_QUICKSTART)
-- 配置架构 -> [CONFIG_SCHEMA.md](CONFIG_SCHEMA)
+- API 概览 -> [API.md](zh-API)
+- 显示 API 指南 -> [guides/DISPLAY_API_GUIDE.md](zh-guides-DISPLAY_API_GUIDE)
+- 显示 API 快速开始 -> [guides/DISPLAY_API_QUICKSTART.md](zh-guides-DISPLAY_API_QUICKSTART)
+- 配置架构 -> [CONFIG_SCHEMA.md](zh-CONFIG_SCHEMA)
 
 ### 系统操作员
-- 运行时配置 -> [CONFIG_SCHEMA.md](CONFIG_SCHEMA)
-- ID 租赁系统 -> [ID_LEASE_SYSTEM.md](ID_LEASE_SYSTEM)
-- ID 租赁配置参考 -> [ID_LEASE_CONFIG_REFERENCE.md](ID_LEASE_CONFIG_REFERENCE)
-- Web 命令参考 -> [guides/WEB_COMMANDS_REFERENCE.md](guides-WEB_COMMANDS_REFERENCE)
-- TUI 快速参考 -> [guides/TUI_QUICK_REFERENCE.md](guides-TUI_QUICK_REFERENCE)
+- 运行时配置 -> [CONFIG_SCHEMA.md](zh-CONFIG_SCHEMA)
+- ID 租赁系统 -> [ID_LEASE_SYSTEM.md](zh-ID_LEASE_SYSTEM)
+- ID 租赁配置参考 -> [ID_LEASE_CONFIG_REFERENCE.md](zh-ID_LEASE_CONFIG_REFERENCE)
+- Web 命令参考 -> [guides/WEB_COMMANDS_REFERENCE.md](zh-guides-WEB_COMMANDS_REFERENCE)
+- TUI 快速参考 -> [guides/TUI_QUICK_REFERENCE.md](zh-guides-TUI_QUICK_REFERENCE)
 
 ### 性能工程师
 - 优化报告 -> [reports/PERFORMANCE_OPTIMIZATION_REPORT.md](reports-PERFORMANCE_OPTIMIZATION_REPORT)
 - 最终性能总结 -> [reports/FINAL_PERFORMANCE_REPORT.md](reports-FINAL_PERFORMANCE_REPORT)
-- 架构演变分析 -> [architecture/ARCHITECTURE_EVOLUTION_COMPARISON.md](architecture-ARCHITECTURE_EVOLUTION_COMPARISON)
+- 架构演变分析 -> [architecture/ARCHITECTURE_EVOLUTION_COMPARISON.md](zh-architecture-ARCHITECTURE_EVOLUTION_COMPARISON)
 
 ### 故障排除
 - Bug 修复说明 -> [reports/BUG_FIX_REPORT.md](reports-BUG_FIX_REPORT)
 - 模块导入修复 -> [internal/FIX_ModuleNotFoundError.md](internal-FIX_ModuleNotFoundError)
 - Web 命令修复 -> [internal/WEB_COMMAND_FIX.md](internal-WEB_COMMAND_FIX)
-- 所有报告 -> [reports/](reports-)
+- 所有报告 -> [reports/](zh-reports-)
 
 ### 架构师 / 维护者
-- 架构 -> [ARCHITECTURE.md](ARCHITECTURE)
-- 核心 API -> [CORE_API.md](CORE_API)
-- FFI 分析 -> [architecture/ARCHITECTURE_FFI_ANALYSIS.md](architecture-ARCHITECTURE_FFI_ANALYSIS)
-- 文档结构 -> [DOCUMENT_ORGANIZATION.md](DOCUMENT_ORGANIZATION)
+- 架构 -> [ARCHITECTURE.md](zh-ARCHITECTURE)
+- 核心 API -> [CORE_API.md](zh-CORE_API)
+- FFI 分析 -> [architecture/ARCHITECTURE_FFI_ANALYSIS.md](zh-architecture-ARCHITECTURE_FFI_ANALYSIS)
+- 文档结构 -> [DOCUMENT_ORGANIZATION.md](zh-DOCUMENT_ORGANIZATION)
 
 ---
 
@@ -93,18 +93,18 @@ os-node native-build
 
 1. **开始插件开发**：
    - [plugins/PLUGIN_STARTER_KIT.md](plugins-PLUGIN_STARTER_KIT)
-   - [plugins/PLUGIN_DEVELOPMENT_SPECIFICATION_2026.md](plugins-PLUGIN_DEVELOPMENT_SPECIFICATION_2026)
-   - [plugins/PLUGIN_QUICK_REFERENCE_2026.md](plugins-PLUGIN_QUICK_REFERENCE_2026)
+   - [plugins/PLUGIN_DEVELOPMENT_SPECIFICATION_2026.md](zh-plugins-PLUGIN_DEVELOPMENT_SPECIFICATION_2026)
+   - [plugins/PLUGIN_QUICK_REFERENCE_2026.md](zh-plugins-PLUGIN_QUICK_REFERENCE_2026)
 
 2. **理解系统内部**：
-   - [README.md](README)
-   - [ARCHITECTURE.md](ARCHITECTURE)
-   - [CORE_API.md](CORE_API)
+   - [README.md](zh-README)
+   - [ARCHITECTURE.md](zh-ARCHITECTURE)
+   - [CORE_API.md](zh-CORE_API)
 
 3. **集成 API**：
-   - [API.md](API)
-   - [guides/DISPLAY_API_GUIDE.md](guides-DISPLAY_API_GUIDE)
-   - [CONFIG_SCHEMA.md](CONFIG_SCHEMA)
+   - [API.md](zh-API)
+   - [guides/DISPLAY_API_GUIDE.md](zh-guides-DISPLAY_API_GUIDE)
+   - [CONFIG_SCHEMA.md](zh-CONFIG_SCHEMA)
 
 4. **追踪变更**：
    - [reports/CHANGELOG.md](reports-CHANGELOG)
@@ -114,8 +114,8 @@ os-node native-build
 
 ## 需要帮助？
 
-- 完整索引：[INDEX.md](INDEX)
-- 文档中心：[README.md](README)
-- 项目根 README：[../README.md](README)
+- 完整索引：[INDEX.md](zh-INDEX)
+- 文档中心：[README.md](zh-README)
+- 项目根 README：[../README.md](zh-README)
 
 _最后更新：2026-04-04（本地工作区）_

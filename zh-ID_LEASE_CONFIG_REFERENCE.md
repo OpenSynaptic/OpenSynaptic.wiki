@@ -6,9 +6,9 @@ language: zh
 
 # ID 租赁配置速查表
 
-**语言**: [English](ID_LEASE_CONFIG_REFERENCE) | [中文](ID_LEASE_CONFIG_REFERENCE)
+**语言**: [English](zh-ID_LEASE_CONFIG_REFERENCE) | [中文](zh-ID_LEASE_CONFIG_REFERENCE)
 
-快速参考所有 ID 租赁配置选项。详细文档见 [ID_LEASE_SYSTEM.md](ID_LEASE_SYSTEM)。
+快速参考所有 ID 租赁配置选项。详细文档见 [ID_LEASE_SYSTEM.md](zh-ID_LEASE_SYSTEM)。
 
 ---
 
@@ -258,5 +258,5 @@ python -u src/main.py config-set engine_settings.precision security_settings.id_
 
 ---
 
-**语言**: [English](ID_LEASE_CONFIG_REFERENCE) | [中文](ID_LEASE_CONFIG_REFERENCE)  
+**语言**: [English](zh-ID_LEASE_CONFIG_REFERENCE) | [中文](zh-ID_LEASE_CONFIG_REFERENCE)  
 **最后更新**: 2026-04-04

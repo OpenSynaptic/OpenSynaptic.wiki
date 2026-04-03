@@ -425,7 +425,7 @@ A: Error is logged to `os_log` and printed to Terminal B. Check Config.json vali
 
 ## See Also
 
-- [README.md](README) – CLI Quick Reference
+- [README.md](en-README) – CLI Quick Reference
 - [src/opensynaptic/CLI/README.md](src-opensynaptic-CLI-README) – Detailed CLI Examples
-- [ARCHITECTURE.md](ARCHITECTURE) – System Architecture
-- [CONFIG_SCHEMA.md](CONFIG_SCHEMA) – Configuration Reference
+- [ARCHITECTURE.md](en-ARCHITECTURE) – System Architecture
+- [CONFIG_SCHEMA.md](en-CONFIG_SCHEMA) – Configuration Reference

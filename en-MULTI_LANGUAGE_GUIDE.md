@@ -6,7 +6,7 @@ language: en
 
 # Multi-Language Documentation Guide
 
-**Language**: [English](MULTI_LANGUAGE_GUIDE) | [简体中文](zh-MULTI_LANGUAGE_GUIDE)  
+**Language**: [English](en-MULTI_LANGUAGE_GUIDE) | [简体中文](zh-MULTI_LANGUAGE_GUIDE)  
 **Last updated**: 2026-04-04
 
 This guide explains how the OpenSynaptic documentation supports multiple languages on GitHub Pages.
@@ -124,7 +124,7 @@ language: zh
 - Translate the page title and all content
 - Maintain the same markdown structure as original
 - Update all internal link paths:
-  - Change `[link](README)` to `[link](README)` in `/zh/` files (same directory)
+  - Change `[link](en-README)` to `[link](en-README)` in `/zh/` files (same directory)
   - Use relative paths correctly for cross-language links
 
 ### Step 4: Add Language Toggle Links
@@ -401,7 +401,7 @@ Add YAML front matter and translate content for each file.
 - [Jekyll Documentation](https://jekyllrb.com/)
 - [GitHub Pages Guide](https://docs.github.com/en/pages)
 - [Markdown Guide](https://www.markdownguide.org/)
-- [OpenSynaptic Main Documentation](README)
+- [OpenSynaptic Main Documentation](en-README)
 
 ---
 
@@ -418,4 +418,4 @@ If you find translation issues or have suggestions:
 
 **Last updated**: 2026-04-04  
 **Maintained by**: OpenSynaptic Community  
-**Language**: [English](MULTI_LANGUAGE_GUIDE) | [简体中文](zh-MULTI_LANGUAGE_GUIDE)
+**Language**: [English](en-MULTI_LANGUAGE_GUIDE) | [简体中文](zh-MULTI_LANGUAGE_GUIDE)

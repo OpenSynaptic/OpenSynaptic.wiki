@@ -16,7 +16,7 @@
 
 ## 🚀 Start Here
 
-<table>
+<table width="100%">
   <tr>
     <td width="33%">
       <h3>🆕 New to OpenSynaptic?</h3>
@@ -77,7 +77,7 @@
 
 ## 🔧 Guides & Tutorials
 
-<table>
+<table width="100%">
   <tr>
     <th align="left" width="25%">🎮 User Interfaces</th>
     <th align="left" width="25%">🔌 Integration</th>
@@ -112,7 +112,7 @@
 
 ## 🎨 Plugin Development
 
-<table>
+<table width="100%">
   <tr>
     <th align="center" width="50%">📘 Getting Started</th>
     <th align="center" width="50%">🔧 Advanced Topics</th>
@@ -139,7 +139,7 @@
 
 ## 📦 Releases & Versions
 
-<table>
+<table width="100%">
   <tr>
     <th align="left">Version</th>
     <th align="left">Documentation</th>
@@ -170,7 +170,7 @@
 
 ## 📊 Reports & Repository
 
-<table>
+<table width="100%">
   <tr>
     <th align="left" width="50%">📈 Reports</th>
     <th align="left" width="50%">📚 Repository</th>

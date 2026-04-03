@@ -18,7 +18,7 @@
 
 ## 🌍 Language Selection
 
-<table>
+<table width="100%">
   <tr>
     <td width="50%" align="center">
       <h3>🇬🇧 English</h3>
@@ -34,6 +34,7 @@
       <h3>🇨🇳 中文</h3>
       <p><strong>全部中文文档</strong></p>
       <p>
+        <a href="zh-Home"><strong>→ 🇨🇳 中文首页</strong></a><br/>
         <a href="Navigation-ZH"><strong>→ 完整导航</strong></a><br/>
         <a href="zh-README">安装指南</a> • 
         <a href="zh-ARCHITECTURE">架构</a> • 
@@ -47,7 +48,7 @@
 
 ## 🎯 Choose Your Path
 
-<table>
+<table width="100%">
   <tr>
     <td align="center" width="25%">
       <h3>👨‍💼</h3>
@@ -80,7 +81,7 @@
 
 ## 📦 What is OpenSynaptic?
 
-<table>
+<table width="100%">
   <tr>
     <th align="left" width="30%">Aspect</th>
     <th align="left" width="70%">Description</th>
@@ -133,7 +134,7 @@ python -u src/main.py core --set rscore --persist
 
 ## 📋 Documentation Highlights
 
-<table>
+<table width="100%">
   <tr>
     <th align="center">🏗️ Architecture</th>
     <th align="center">🔌 APIs</th>
@@ -172,7 +173,7 @@ python -u src/main.py core --set rscore --persist
 
 ## 🔧 Common Tasks
 
-<table>
+<table width="100%">
   <tr>
     <th align="left">I want to...</th>
     <th align="left">Go to...</th>
@@ -223,7 +224,7 @@ python -u src/main.py core --set rscore --persist
 
 ## 📊 Wiki Statistics
 
-<table>
+<table width="100%">
   <tr>
     <th align="center">📍 Metric</th>
     <th align="center">📈 Value</th>

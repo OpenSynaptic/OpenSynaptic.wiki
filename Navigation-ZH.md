@@ -16,7 +16,7 @@
 
 ## 🚀 从这里开始
 
-<table>
+<table width="100%">
   <tr>
     <td width="33%">
       <h3>🆕 初次接触？</h3>
@@ -77,7 +77,7 @@
 
 ## 🔧 指南与教程
 
-<table>
+<table width="100%">
   <tr>
     <th align="left" width="25%">🎮 用户界面</th>
     <th align="left" width="25%">🔌 集成</th>
@@ -111,7 +111,7 @@
 
 ## 🎨 插件开发
 
-<table>
+<table width="100%">
   <tr>
     <th align="center" width="50%">📘 快速开始</th>
     <th align="center" width="50%">🔧 高级主题</th>
@@ -137,7 +137,7 @@
 
 ## 📦 版本发布
 
-<table>
+<table width="100%">
   <tr>
     <th align="left">版本</th>
     <th align="left">文档</th>
@@ -168,7 +168,7 @@
 
 ## 📊 报告与资源库
 
-<table>
+<table width="100%">
   <tr>
     <th align="left" width="50%">📈 报告</th>
     <th align="left" width="50%">📚 资源库</th>

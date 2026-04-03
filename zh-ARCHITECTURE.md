@@ -19,7 +19,7 @@ OpenSynaptic 是一个 **2-N-2 IoT 协议栈**，旨在为传感器数据实现�
 
 ### 管道阶段 - Pipeline Stages
 
-```
+
 传感器数据 (Sensor Data)
     ↓
 转标准化阶段 (Standardization) - UCUM 单位标准化
@@ -106,7 +106,7 @@ OpenSynaptic 支持**双后端架构**：
 
 ### 完整流程 - Full Pipeline
 
-```
+
 1. 传感器数据输入
    温度: 25.5°C → UCUM 标准: 298.65 K
 

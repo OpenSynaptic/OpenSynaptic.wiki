@@ -5,6 +5,20 @@
 
 ---
 
+## 🌍 Choose Your Language
+
+### English 🇬🇧
+- **[Full Navigation →](Navigation-EN)** - Complete documentation index in English
+- [README](en-README) - Installation and overview  
+- [Quick Start](en-QUICK_START) - Get running in 5 minutes
+
+### 中文 🇨🇳
+- **[完整导航 →](Navigation-ZH)** - 中文文档完整索引
+- [README](zh-README) - 安装和概览
+- [快速开始](zh-QUICK_START) - 5分钟快速开始
+
+---
+
 ## 🚀 Quick Start
 
 ### Choose Your Path

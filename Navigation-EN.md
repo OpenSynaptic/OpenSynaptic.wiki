@@ -1,82 +1,225 @@
-## 📚 OpenSynaptic Wiki - English Navigation
+# 📚 OpenSynaptic Complete Navigation
 
-### 🚀 Getting Started
-- [README](en-README) — Installation and quickstart
-- [Quick Start Guide](en-QUICK_START) — Run your first command
-- [Architecture Overview](en-ARCHITECTURE) — System design
+<div align="center">
 
-### 🏗️ Core Architecture
-- [Core Pipeline Interface](en-architecture-CORE_PIPELINE_INTERFACE_EXPOSURE)
-- [Architecture Evolution](en-architecture-ARCHITECTURE_EVOLUTION_COMPARISON)
-- [FFI Analysis](en-architecture-ARCHITECTURE_FFI_ANALYSIS)
-- [FFI Verification Diagrams](en-architecture-FFI_VERIFICATION_DIAGRAMS)
+**Full English Documentation Index** — 110+ Pages
 
-### 🔌 APIs & Protocols
-- [API Overview](en-API) — Main API reference
-- [Core API](en-CORE_API) — Core interface details
-- [Pycore/Rust API](en-PYCORE_RUST_API) — Python bindings
-- [Rscore API](en-RSCORE_API) — Rust core interface
-- [Transporter Plugin](en-TRANSPORTER_PLUGIN) — Transport layer
+[![](https://img.shields.io/badge/language-English-blue?style=flat-square)]()
+[![](https://img.shields.io/badge/total%20pages-110%2B-brightgreen?style=flat-square)]()
+[![](https://img.shields.io/badge/last%20updated-2026--04--04-blueviolet?style=flat-square)]()
 
-### ⚙️ Configuration
-- [Configuration Schema](en-CONFIG_SCHEMA) — Full config reference
-- [ID Lease System](en-ID_LEASE_SYSTEM) — Device ID management
-- [ID Lease Config](en-ID_LEASE_CONFIG_REFERENCE) — Quick config guide
+[🇨🇳 中文版本](Navigation-ZH) • [🏠 Home](Home) • [🔍 Full Index](en-INDEX)
 
-### 🔧 Guides & Tutorials
-- [Display API Guide](en-guides-DISPLAY_API_GUIDE) — Display system
-- [Display API Quickstart](en-guides-DISPLAY_API_QUICKSTART)
-- [WEB Commands](en-guides-WEB_COMMANDS_REFERENCE) — Web UI commands
-- [TUI Quick Reference](en-guides-TUI_QUICK_REFERENCE) — Terminal UI
-- [Restart Command Guide](en-guides-RESTART_COMMAND_GUIDE)
-- [Quick Reference](en-guides-QUICK_REFERENCE) — Handy cheat sheet
-- [Drivers Quick Ref](en-guides-drivers-quick-reference)
-- [Upgrade v0.3.0](en-guides-upgrade-v0.3.0)
-
-### 🎯 Features
-- [Port Forwarder Guide](en-features-PORT_FORWARDER_COMPLETE_GUIDE)
-- [Port Forwarder 1-to-N](en-features-PORT_FORWARDER_ONE_TO_MANY_GUIDE)
-- [Enhanced Port Forwarder](en-features-ENHANCED_PORT_FORWARDER_GUIDE)
-- [Feature Toggle Guide](en-features-FEATURE_TOGGLE_GUIDE)
-- [Universal Driver Support](en-features-IMPLEMENTATION_universal_driver_support)
-
-### 🔌 Plugin Development
-- [Plugin Development Spec 2026](en-plugins-PLUGIN_DEVELOPMENT_SPECIFICATION_2026) — Latest spec
-- [Plugin Starter Kit](en-plugins-PLUGIN_STARTER_KIT) — Get started here
-- [Plugin Quick Reference](en-plugins-PLUGIN_QUICK_REFERENCE) — Quick lookup
-- [Plugin Hijacking: Port Forward](en-plugins-PLUGIN_HIJACKING_PORT_FORWARDING)
-- [Plugin Hijacking: Code](en-plugins-PLUGIN_HIJACKING_PRACTICAL_CODE)
-- [Plugin Docs Index](en-plugins-PLUGIN_DOCS_INDEX)
-- [Legacy Plugin Spec](en-plugins-PLUGIN_DEVELOPMENT_SPECIFICATION)
-
-### 📦 Releases
-- [v1.1.0](en-releases-v1.1.0) — Latest release
-- [v1.0.0-rc1](en-releases-v1.0.0-rc1)
-- [v0.3.0 Announcement](en-releases-v0.3.0_announcement_en)
-- [v0.2.0 Announcement](en-releases-v0.2.0_announcement)
-- [Release Checklist](en-releases-RELEASE_CHECKLIST)
-
-### 📊 Reports & Logs
-- [Changelog 2026-03-24](en-reports-CHANGELOG_2026M03_24) — Recent changes
-- [Documentation Audit](en-reports-DOC_FRESHNESS_AUDIT_2026-04-02)
-- [Implementation Complete](en-reports-IMPLEMENTATION_COMPLETE)
-- [Performance Report](en-reports-FINAL_PERFORMANCE_REPORT)
-- [Display API Report](en-reports-DISPLAY_API_FINAL_REPORT)
-- [Driver Capabilities](en-reports-drivers-final-capability-audit)
-- [TUI Refactor Summary](en-reports-TUI_REFACTOR_COMPLETION_SUMMARY)
-
-### 🔬 Internal Docs
-- [Agents](en-internal-AGENTS)
-- [Pycore Internals](en-internal-PYCORE_INTERNALS)
-- [Performance Playbook Phase 1](en-internal-PHASE1_PERF_PLAYBOOK)
-- [Performance Playbook Phase 2](en-internal-PHASE2_PERF_PLAYBOOK)
-- [Optimization Report](en-internal-OPTIMIZATION_REPORT)
-
-### 📖 Documentation
-- [Full Index](en-INDEX) — Complete document list
-- [Documentation Organization](en-DOCUMENT_ORGANIZATION)
-- [i18n Guide](en-I18N) — Internationalization
+</div>
 
 ---
 
-**[🌍 Switch to 中文](Navigation-ZH) | [🏠 Back to Home](Home)**
+## 🚀 Start Here
+
+<table>
+  <tr>
+    <td width="33%">
+      <h3>🆕 New to OpenSynaptic?</h3>
+      <ul>
+        <li><a href="en-README"><strong>README</strong></a><br/>Installation and quickstart</li>
+        <li><a href="en-QUICK_START">Quick Start</a><br/>Run your first command</li>
+        <li><a href="en-ARCHITECTURE">Architecture</a><br/>System design overview</li>
+      </ul>
+    </td>
+    <td width="33%">
+      <h3>🔍 Quick Lookup</h3>
+      <ul>
+        <li><a href="en-guides-QUICK_REFERENCE">Quick Reference</a><br/>Handy cheat sheet</li>
+        <li><a href="en-guides-TUI_QUICK_REFERENCE">TUI Commands</a><br/>Terminal UI reference</li>
+        <li><a href="en-guides-WEB_COMMANDS_REFERENCE">Web Commands</a><br/>Web UI reference</li>
+      </ul>
+    </td>
+    <td width="33%">
+      <h3>⭐ Recommended</h3>
+      <ul>
+        <li><a href="en-CONFIG_SCHEMA">Config Schema</a><br/>Full configuration guide</li>
+        <li><a href="en-API">API Overview</a><br/>All public APIs</li>
+        <li><a href="en-plugins-PLUGIN_DEVELOPMENT_SPECIFICATION_2026">Plugin Spec</a><br/>Latest plugin dev</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🏗️ Architecture & Design
+
+| Topic | Documents |
+|-------|-----------|
+| **Core Pipeline** | [Core Pipeline Interface](en-architecture-CORE_PIPELINE_INTERFACE_EXPOSURE) • [Evolution](en-architecture-ARCHITECTURE_EVOLUTION_COMPARISON) • [FFI Analysis](en-architecture-ARCHITECTURE_FFI_ANALYSIS) • [FFI Diagrams](en-architecture-FFI_VERIFICATION_DIAGRAMS) |
+| **Main Architecture** | [Architecture Overview](en-ARCHITECTURE) (essential read) |
+
+---
+
+## 🔌 APIs & Bindings
+
+| Level | Documents |
+|-------|-----------|
+| **Public APIs** | [API Overview](en-API) — Start here • [Core API](en-CORE_API) — Detailed reference |
+| **Language Bindings** | [Pycore/Rust API](en-PYCORE_RUST_API) — Python bindings • [Rscore API](en-RSCORE_API) — Rust interface |
+| **Transport** | [Transporter Plugin](en-TRANSPORTER_PLUGIN) — Custom transports • [Display API](en-guides-DISPLAY_API_GUIDE) — UI system |
+
+---
+
+## ⚙️ Configuration & Management
+
+| Topic | Documents |
+|-------|-----------|
+| **Configuration** | [Config Schema](en-CONFIG_SCHEMA) — Full reference • [ID Lease System](en-ID_LEASE_SYSTEM) — Device ID mgmt • [ID Lease Config](en-ID_LEASE_CONFIG_REFERENCE) — Quick guide |
+| **Operations** | [Restart Command](en-guides-RESTART_COMMAND_GUIDE) — Graceful restarts • [Feature Toggles](en-features-FEATURE_TOGGLE_GUIDE) — Enable/disable |
+
+---
+
+## 🔧 Guides & Tutorials
+
+<table>
+  <tr>
+    <th align="left" width="25%">🎮 User Interfaces</th>
+    <th align="left" width="25%">🔌 Integration</th>
+    <th align="left" width="25%">📡 Networking</th>
+    <th align="left" width="25%">🚀 Advanced</th>
+  </tr>
+  <tr>
+    <td>
+      • <a href="en-guides-DISPLAY_API_GUIDE">Display API</a><br/>
+      • <a href="en-guides-DISPLAY_API_QUICKSTART">Display Quickstart</a><br/>
+      • <a href="en-guides-TUI_QUICK_REFERENCE">TUI Ref</a><br/>
+      • <a href="en-guides-WEB_COMMANDS_REFERENCE">Web Commands</a>
+    </td>
+    <td>
+      • <a href="en-guides-QUICK_REFERENCE">Quick Ref</a><br/>
+      • <a href="en-guides-drivers-quick-reference">Drivers Ref</a><br/>
+      • <a href="en-guides-upgrade-v0.3.0">Upgrade v0.3.0</a>
+    </td>
+    <td>
+      • <a href="en-features-PORT_FORWARDER_COMPLETE_GUIDE">Port Forwarder</a><br/>
+      • <a href="en-features-PORT_FORWARDER_ONE_TO_MANY_GUIDE">Port Forward 1-to-N</a><br/>
+      • <a href="en-features-ENHANCED_PORT_FORWARDER_GUIDE">Enhanced Port Fwd</a>
+    </td>
+    <td>
+      • <a href="en-features-IMPLEMENTATION_universal_driver_support">Driver Support</a><br/>
+      • <a href="en-features-FEATURE_TOGGLE_GUIDE">Feature Toggles</a>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🎨 Plugin Development
+
+<table>
+  <tr>
+    <th align="center" width="50%">📘 Getting Started</th>
+    <th align="center" width="50%">🔧 Advanced Topics</th>
+  </tr>
+  <tr>
+    <td>
+      <strong>1. <a href="en-plugins-PLUGIN_DEVELOPMENT_SPECIFICATION_2026">Plugin Spec 2026</a></strong><br/>
+      Latest specification and requirements<br/><br/>
+      <strong>2. <a href="en-plugins-PLUGIN_STARTER_KIT">Starter Kit</a></strong><br/>
+      Copy-paste template to begin<br/><br/>
+      <strong>3. <a href="en-plugins-PLUGIN_QUICK_REFERENCE">Quick Reference</a></strong><br/>
+      API lookup and examples
+    </td>
+    <td>
+      • <a href="en-plugins-PLUGIN_HIJACKING_PORT_FORWARDING">Hijacking: Port Forward</a><br/>
+      • <a href="en-plugins-PLUGIN_HIJACKING_PRACTICAL_CODE">Hijacking: Code Patterns</a><br/>
+      • <a href="en-plugins-PLUGIN_DOCS_INDEX">Docs Index</a><br/>
+      • <a href="en-plugins-PLUGIN_DEVELOPMENT_SPECIFICATION">Legacy Spec</a><br/>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 📦 Releases & Versions
+
+<table>
+  <tr>
+    <th align="left">Version</th>
+    <th align="left">Documentation</th>
+  </tr>
+  <tr>
+    <td><strong>v1.1.0</strong> (Latest)</td>
+    <td><a href="en-releases-v1.1.0">Release Notes</a></td>
+  </tr>
+  <tr>
+    <td><strong>v1.0.0-rc1</strong></td>
+    <td><a href="en-releases-v1.0.0-rc1">Release Notes</a></td>
+  </tr>
+  <tr>
+    <td><strong>v0.3.0</strong></td>
+    <td><a href="en-releases-v0.3.0_announcement_en">Announcement</a></td>
+  </tr>
+  <tr>
+    <td><strong>v0.2.0</strong></td>
+    <td><a href="en-releases-v0.2.0_announcement">Announcement</a></td>
+  </tr>
+  <tr>
+    <td><strong>Release Management</strong></td>
+    <td><a href="en-releases-RELEASE_CHECKLIST">Release Checklist</a></td>
+  </tr>
+</table>
+
+---
+
+## 📊 Reports & Repository
+
+<table>
+  <tr>
+    <th align="left" width="50%">📈 Reports</th>
+    <th align="left" width="50%">📚 Repository</th>
+  </tr>
+  <tr>
+    <td>
+      • <a href="en-reports-CHANGELOG_2026M03_24">2026-03-24 Changelog</a><br/>
+      • <a href="en-reports-DOC_FRESHNESS_AUDIT_2026-04-02">Doc Freshness Audit</a><br/>
+      • <a href="en-reports-IMPLEMENTATION_COMPLETE">Implementation Status</a><br/>
+      • <a href="en-reports-FINAL_PERFORMANCE_REPORT">Performance Report</a><br/>
+      • <a href="en-reports-DISPLAY_API_FINAL_REPORT">Display API Report</a><br/>
+      • <a href="en-reports-drivers-final-capability-audit">Driver Audit</a><br/>
+      • <a href="en-reports-TUI_REFACTOR_COMPLETION_SUMMARY">TUI Refactor</a>
+    </td>
+    <td>
+      • <a href="en-INDEX">Complete Index</a><br/>
+      • <a href="en-DOCUMENT_ORGANIZATION">Doc Organization</a><br/>
+      • <a href="en-I18N">i18n Guide</a><br/><br/>
+      <em>Full document repository with<br/>
+      all 110+ English pages</em>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🔬 Internal & Advanced
+
+| Category | Documents |
+|----------|-----------|
+| **Performance** | [Playbook Phase 1](en-internal-PHASE1_PERF_PLAYBOOK) • [Playbook Phase 2](en-internal-PHASE2_PERF_PLAYBOOK) • [Optimization Report](en-internal-OPTIMIZATION_REPORT) |
+| **Deep Dives** | [Agents](en-internal-AGENTS) • [Pycore Internals](en-internal-PYCORE_INTERNALS) |
+
+---
+
+## 🌐 Quick Navigation
+
+<div align="center">
+
+### Language & Home
+[🇨🇳 **中文导航**](Navigation-ZH) | [🏠 **Home**](Home) | [🔍 **Full Index**](en-INDEX)
+
+### Common Tasks
+[How to Install?](en-README) — [How to Configure?](en-CONFIG_SCHEMA) — [How to Build Plugin?](en-plugins-PLUGIN_STARTER_KIT)
+
+---
+
+**Last Updated:** 2026-04-04 | **Total Pages:** 110+ | **Status:** ✅ Complete
+
+[⬆ Back to top](#-opensynaptic-complete-navigation)
+
+</div>

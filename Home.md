@@ -1,191 +1,316 @@
 # 🎯 OpenSynaptic Wiki
 
-> **A 2-N-2 IoT Protocol Stack** — Standardize, Compress, Dispatch  
-> [GitHub](https://github.com/opensynaptic/opensynaptic) | [Issues](https://github.com/opensynaptic/opensynaptic/issues) | [Discussions](https://github.com/opensynaptic/opensynaptic/discussions)
+<div align="center">
 
----
+**A 2-N-2 IoT Protocol Stack** — Standardize • Compress • Dispatch
 
-## 🌍 Choose Your Language
+[![Latest Release](https://img.shields.io/badge/release-v1.1.0-blue?style=flat-square)](en-releases-v1.1.0)
+[![Documentation](https://img.shields.io/badge/docs-201%20pages-brightgreen?style=flat-square)](en-INDEX)
+[![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)](https://github.com/opensynaptic/opensynaptic/blob/main/LICENSE)
+[![Status](https://img.shields.io/badge/status-Active-success?style=flat-square)]()
+[![Languages](https://img.shields.io/badge/languages-EN%20%7C%20中文-orange?style=flat-square)]()
 
-### English 🇬🇧
-- **[Full Navigation →](Navigation-EN)** - Complete documentation index in English
-- [README](en-README) - Installation and overview  
-- [Quick Start](en-QUICK_START) - Get running in 5 minutes
+[GitHub](https://github.com/opensynaptic/opensynaptic) • [Issues](https://github.com/opensynaptic/opensynaptic/issues) • [Discussions](https://github.com/opensynaptic/opensynaptic/discussions)
 
-### 中文 🇨🇳
-- **[完整导航 →](Navigation-ZH)** - 中文文档完整索引
-- [README](zh-README) - 安装和概览
-- [快速开始](zh-QUICK_START) - 5分钟快速开始
-
----
-
-## 🚀 Quick Start
-
-### Choose Your Path
-
-#### 👨‍💼 **First Time Here?**
-Start with these essentials:
-1. **[📖 README](en-README)** — Installation, overview, and first run
-2. **🏗️ [Architecture](en-ARCHITECTURE)** — Understand the system design
-3. **⚙️ [Configuration](en-CONFIG_SCHEMA)** — Configure your deployment
-4. **💻 [Quick Start Guide](en-QUICK_START)** — Run your first command
-
-#### 🔌 **Plugin Developer?**
-Build plugins in minutes:
-- **[📘 Plugin Dev Spec 2026](en-plugins-PLUGIN_DEVELOPMENT_SPECIFICATION_2026)** — Latest specs and requirements
-- **[🚀 Plugin Starter Kit](en-plugins-PLUGIN_STARTER_KIT)** — Copy-paste template to begin
-- **[⚡ Quick Reference](en-plugins-PLUGIN_QUICK_REFERENCE)** — API lookup and examples
-
-#### 🔧 **System Operator?**
-Manage and optimize deployments:
-- **[🎮 TUI Quick Reference](en-guides-TUI_QUICK_REFERENCE)** — Terminal UI commands
-- **[🌐 WEB Commands](en-guides-WEB_COMMANDS_REFERENCE)** — Web interface reference
-- **[🔑 ID Lease Config](en-ID_LEASE_CONFIG_REFERENCE)** — Device ID management
-- **[🔄 Restart Command](en-guides-RESTART_COMMAND_GUIDE)** — Graceful restarts
-
-#### 📚 **API Engineer?**
-Deep dive into the platform:
-- **[🔌 Core API](en-CORE_API)** — Main interfaces
-- **[🐍 Pycore/Rust API](en-PYCORE_RUST_API)** — Python bindings
-- **[🦀 Rscore API](en-RSCORE_API)** — Rust internals
-- **[📡 Transporter Plugin](en-TRANSPORTER_PLUGIN)** — Custom transports
-
----
-
-## 📚 Browse by Category
-
-### 🏗️ Architecture & Design
-Understand how OpenSynaptic works internally:
-- [Core Architecture](en-ARCHITECTURE) — Main pipeline
-- [Core Pipeline Interface](en-architecture-CORE_PIPELINE_INTERFACE_EXPOSURE) — Internal contracts
-- [Architecture Evolution](en-architecture-ARCHITECTURE_EVOLUTION_COMPARISON) — Design decisions
-- [FFI Analysis](en-architecture-ARCHITECTURE_FFI_ANALYSIS) — Foreign function interface
-
-### 🔌 APIs & Integrations
-Detailed API documentation:
-- [API Overview](en-API) — All public APIs
-- [Core API](en-CORE_API) — Orchestration layer
-- [Pycore/Rust API](en-PYCORE_RUST_API) — Python/Rust bindings
-- [Rscore API](en-RSCORE_API) — Rust-only features
-- [Display API Guide](en-guides-DISPLAY_API_GUIDE) — Visualization system
-
-### ⚙️ Configuration & Management
-How to configure and manage the system:
-- [Configuration Schema](en-CONFIG_SCHEMA) — Complete reference
-- [ID Lease System](en-ID_LEASE_SYSTEM) — Device ID allocation
-- [Feature Toggles](en-features-FEATURE_TOGGLE_GUIDE) — Enable/disable features
-
-### 🎯 Features & Capabilities
-Advanced features documentation:
-- [Port Forwarder](en-features-PORT_FORWARDER_COMPLETE_GUIDE) — Route data
-- [Universal Driver Support](en-features-IMPLEMENTATION_universal_driver_support) — Custom drivers
-- [Enhanced Port Forwarding](en-features-ENHANCED_PORT_FORWARDER_GUIDE) — Advanced routing
-
-### 🔧 Guides & Tutorials
-Step-by-step guides:
-- [Display API](en-guides-DISPLAY_API_GUIDE) — Build UI components
-- [TUI Quick Reference](en-guides-TUI_QUICK_REFERENCE) — Terminal commands
-- [WEB Commands](en-guides-WEB_COMMANDS_REFERENCE) — Web API
-- [Drivers Quick Ref](en-guides-drivers-quick-reference) — Device drivers
-
-### 🎨 Plugin Development
-Create custom plugins:
-- **[Plugin Development Specification](en-plugins-PLUGIN_DEVELOPMENT_SPECIFICATION_2026)** ⭐ Start here
-- [Plugin Starter Kit](en-plugins-PLUGIN_STARTER_KIT) — Template code
-- [Quick Reference](en-plugins-PLUGIN_QUICK_REFERENCE) — API summary
-- [Hijacking: Port Forwarding](en-plugins-PLUGIN_HIJACKING_PORT_FORWARDING) — Advanced pattern
-- [Docs Index](en-plugins-PLUGIN_DOCS_INDEX) — All plugin docs
-
-### 📦 Releases & Changes
-Version history and announcements:
-- [v1.1.0](en-releases-v1.1.0) — Latest release
-- [v1.0.0-rc1](en-releases-v1.0.0-rc1)
-- [Release Checklist](en-releases-RELEASE_CHECKLIST) — Release process
-- [Changelog](en-reports-CHANGELOG_2026M03_24) — Recent changes
-
-### 📊 Technical Reports
-In-depth technical documentation:
-- [Implementation Complete](en-reports-IMPLEMENTATION_COMPLETE)
-- [Performance Report](en-reports-FINAL_PERFORMANCE_REPORT)
-- [Display API Report](en-reports-DISPLAY_API_FINAL_REPORT)
-- [Documentation Audit](en-reports-DOC_FRESHNESS_AUDIT_2026-04-02)
-- [Driver Capabilities](en-reports-drivers-final-capability-audit)
-
-### 🏷️ Internal Documentation
-Internal development resources:
-- [Performance Playbooks](en-internal-PHASE1_PERF_PLAYBOOK) — Optimization guides
-- [Pycore Internals](en-internal-PYCORE_INTERNALS) — Python core details
-- [Agents](en-internal-AGENTS) — Automation framework
+</div>
 
 ---
 
 ## 🌍 Language Selection
 
-### English
-- **Full Navigation**: See left sidebar for complete English documentation
-- **[Complete Index](en-INDEX)** — Every English document
-
-### 中文 (Chinese)
-- **[README 中文](zh-README)** — 项目概览
-- **[完整索引](zh-INDEX)** — 所有中文文档
-- **[快速开始](zh-QUICK_START)** — 快速入门
-
----
-
-## 💡 Common Tasks
-
-### I want to...
-
-**...install and run OpenSynaptic**
-→ [README](en-README) & [Quick Start](en-QUICK_START)
-
-**...build a plugin**
-→ [Plugin Starter Kit](en-plugins-PLUGIN_STARTER_KIT)
-
-**...understand the architecture**
-→ [Architecture](en-ARCHITECTURE)
-
-**...configure the system**
-→ [Configuration Schema](en-CONFIG_SCHEMA)
-
-**...manage device IDs**
-→ [ID Lease Config](en-ID_LEASE_CONFIG_REFERENCE)
-
-**...reference APIs**
-→ [API Overview](en-API)
-
-**...check system status**
-→ [TUI Quick Ref](en-guides-TUI_QUICK_REFERENCE)
-
-**...see what changed**
-→ [Changelog](en-reports-CHANGELOG_2026M03_24)
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <h3>🇬🇧 English</h3>
+      <p><strong>Full documentation in English</strong></p>
+      <p>
+        <a href="Navigation-EN"><strong>→ Full Navigation</strong></a><br/>
+        <a href="en-README">Installation</a> • 
+        <a href="en-ARCHITECTURE">Architecture</a> • 
+        <a href="en-QUICK_START">Quick Start</a>
+      </p>
+    </td>
+    <td width="50%" align="center">
+      <h3>🇨🇳 中文</h3>
+      <p><strong>全部中文文档</strong></p>
+      <p>
+        <a href="Navigation-ZH"><strong>→ 完整导航</strong></a><br/>
+        <a href="zh-README">安装指南</a> • 
+        <a href="zh-ARCHITECTURE">架构</a> • 
+        <a href="zh-QUICK_START">快速开始</a>
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 📞 Support & Community
+## 🎯 Choose Your Path
 
-- 🐛 **Found a bug?** [Open an Issue](https://github.com/opensynaptic/opensynaptic/issues)
-- 💬 **Have questions?** [Start a Discussion](https://github.com/opensynaptic/opensynaptic/discussions)
-- 📝 **Want to contribute?** Check the [GitHub Repository](https://github.com/opensynaptic/opensynaptic)
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <h3>👨‍💼</h3>
+      <h4>First Time?</h4>
+      <p>New to OpenSynaptic?</p>
+      <a href="en-README" style="display: inline-block; padding: 8px 16px; background: #0366d6; color: white; text-decoration: none; border-radius: 4px; font-weight: bold;">Get Started →</a>
+    </td>
+    <td align="center" width="25%">
+      <h3>🔧</h3>
+      <h4>Operator</h4>
+      <p>Deploy & manage</p>
+      <a href="Navigation-EN" style="display: inline-block; padding: 8px 16px; background: #28a745; color: white; text-decoration: none; border-radius: 4px; font-weight: bold;">Configure →</a>
+    </td>
+    <td align="center" width="25%">
+      <h3>🔌</h3>
+      <h4>Developer</h4>
+      <p>Build plugins</p>
+      <a href="en-plugins-PLUGIN_DEVELOPMENT_SPECIFICATION_2026" style="display: inline-block; padding: 8px 16px; background: #6f42c1; color: white; text-decoration: none; border-radius: 4px; font-weight: bold;">Dev Guide →</a>
+    </td>
+    <td align="center" width="25%">
+      <h3>📚</h3>
+      <h4>Architecture</h4>
+      <p>Understand system</p>
+      <a href="en-ARCHITECTURE" style="display: inline-block; padding: 8px 16px; background: #fd7e14; color: white; text-decoration: none; border-radius: 4px; font-weight: bold;">Learn →</a>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 📋 Wiki Statistics
+## 📦 What is OpenSynaptic?
 
-| Metric | Value |
-|--------|-------|
-| Total Documents | 201 |
-| English Docs | ~110 |
-| Chinese Docs | ~91 |
-| Last Updated | 2026-04-04 |
-| Flattened Structure | ✅ Yes |
+<table>
+  <tr>
+    <th align="left" width="30%">Aspect</th>
+    <th align="left" width="70%">Description</th>
+  </tr>
+  <tr>
+    <td><strong>Core Purpose</strong></td>
+    <td>2-N-2 IoT protocol stack for standardizing, compressing, and dispatching sensor data across heterogeneous networks</td>
+  </tr>
+  <tr>
+    <td><strong>Pipeline</strong></td>
+    <td><code>sensors → standardize (UCUM) → compress (Base62) → fuse (FULL/DIFF) → dispatch (transport)</code></td>
+  </tr>
+  <tr>
+    <td><strong>Key Features</strong></td>
+    <td>Multi-language backends (Python, Rust), pluggable transporters (UDP, MQTT, UART), device ID leasing, TUI + Web UI</td>
+  </tr>
+  <tr>
+    <td><strong>Scalability</strong></td>
+    <td>Tested on 1M+ messages, 12 protocol types, stress tested up to 200 concurrent workers</td>
+  </tr>
+  <tr>
+    <td><strong>Use Cases</strong></td>
+    <td>Sensor networks, edge computing, IoT gateways, protocol bridging, heterogeneous device management</td>
+  </tr>
+</table>
+
+---
+
+## ⚡ Quick Commands
+
+```powershell
+# Install and run
+pip install -e .
+os-node demo --open-browser
+
+# Run tests
+py -3 -m pytest --cov=opensynaptic tests
+python scripts/integration_test.py
+
+# Plugin development
+python -u src/main.py plugin-test --suite component
+python -u src/main.py plugin-test --suite integration
+
+# System information
+python -u src/main.py native-check
+python -u src/main.py core --set rscore --persist
+```
+
+---
+
+## 📋 Documentation Highlights
+
+<table>
+  <tr>
+    <th align="center">🏗️ Architecture</th>
+    <th align="center">🔌 APIs</th>
+    <th align="center">⚙️ Configuration</th>
+    <th align="center">🎯 Guides</th>
+  </tr>
+  <tr>
+    <td>
+      • [Core Architecture](en-ARCHITECTURE)<br/>
+      • [Design Evolution](en-architecture-ARCHITECTURE_EVOLUTION_COMPARISON)<br/>
+      • [FFI Analysis](en-architecture-ARCHITECTURE_FFI_ANALYSIS)<br/>
+      • [API Spec](en-API)
+    </td>
+    <td>
+      • [Core API](en-CORE_API)<br/>
+      • [Pycore/Rust](en-PYCORE_RUST_API)<br/>
+      • [Rscore API](en-RSCORE_API)<br/>
+      • [Display API](en-guides-DISPLAY_API_GUIDE)
+    </td>
+    <td>
+      • [Config Schema](en-CONFIG_SCHEMA)<br/>
+      • [ID Lease System](en-ID_LEASE_SYSTEM)<br/>
+      • [Feature Toggles](en-features-FEATURE_TOGGLE_GUIDE)<br/>
+      • [Quick Ref](en-ID_LEASE_CONFIG_REFERENCE)
+    </td>
+    <td>
+      • [TUI Guide](en-guides-TUI_QUICK_REFERENCE)<br/>
+      • [Web Commands](en-guides-WEB_COMMANDS_REFERENCE)<br/>
+      • [Drivers Ref](en-guides-drivers-quick-reference)<br/>
+      • [Restart Guide](en-guides-RESTART_COMMAND_GUIDE)
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🔧 Common Tasks
+
+<table>
+  <tr>
+    <th align="left">I want to...</th>
+    <th align="left">Go to...</th>
+  </tr>
+  <tr>
+    <td>Install OpenSynaptic</td>
+    <td>[README](en-README) → [Quick Start](en-QUICK_START)</td>
+  </tr>
+  <tr>
+    <td>Understand the system design</td>
+    <td>[Architecture](en-ARCHITECTURE) → [Core API](en-CORE_API)</td>
+  </tr>
+  <tr>
+    <td>Configure my deployment</td>
+    <td>[Config Schema](en-CONFIG_SCHEMA) → [ID Lease](en-ID_LEASE_SYSTEM)</td>
+  </tr>
+  <tr>
+    <td>Manage device IDs</td>
+    <td>[ID Lease System](en-ID_LEASE_SYSTEM) → [ID Lease Config](en-ID_LEASE_CONFIG_REFERENCE)</td>
+  </tr>
+  <tr>
+    <td>Build a custom plugin</td>
+    <td>[Plugin Spec](en-plugins-PLUGIN_DEVELOPMENT_SPECIFICATION_2026) → [Starter Kit](en-plugins-PLUGIN_STARTER_KIT)</td>
+  </tr>
+  <tr>
+    <td>Use the Terminal UI</td>
+    <td>[TUI Quick Reference](en-guides-TUI_QUICK_REFERENCE) → [Display API](en-guides-DISPLAY_API_GUIDE)</td>
+  </tr>
+  <tr>
+    <td>Configure network transports</td>
+    <td>[Transporter Plugin](en-TRANSPORTER_PLUGIN) → [Port Forwarder](en-features-PORT_FORWARDER_COMPLETE_GUIDE)</td>
+  </tr>
+  <tr>
+    <td>Optimize for performance</td>
+    <td>[Performance Report](en-reports-FINAL_PERFORMANCE_REPORT) → [Perf Playbooks](en-internal-PHASE1_PERF_PLAYBOOK)</td>
+  </tr>
+  <tr>
+    <td>Set up graceful restarts</td>
+    <td>[Restart Guide](en-guides-RESTART_COMMAND_GUIDE)</td>
+  </tr>
+  <tr>
+    <td>Check implementation status</td>
+    <td>[Implementation Complete](en-reports-IMPLEMENTATION_COMPLETE) → [Changelog](en-reports-CHANGELOG_2026M03_24)</td>
+  </tr>
+</table>
+
+---
+
+## 📊 Wiki Statistics
+
+<table>
+  <tr>
+    <th align="center">📍 Metric</th>
+    <th align="center">📈 Value</th>
+  </tr>
+  <tr>
+    <td><strong>Total Pages</strong></td>
+    <td>201</td>
+  </tr>
+  <tr>
+    <td><strong>English Documents</strong></td>
+    <td>110+</td>
+  </tr>
+  <tr>
+    <td><strong>Chinese Documents (中文)</strong></td>
+    <td>91+</td>
+  </tr>
+  <tr>
+    <td><strong>Plugin Resources</strong></td>
+    <td>8+</td>
+  </tr>
+  <tr>
+    <td><strong>Technical Reports</strong></td>
+    <td>12+</td>
+  </tr>
+  <tr>
+    <td><strong>Last Updated</strong></td>
+    <td>2026-04-04</td>
+  </tr>
+</table>
+
+---
+
+## 🌳 Knowledge Base Structure
+
+```
+OpenSynaptic Wiki Root
+├── 📍 Home (This page)
+├── 📍 Navigation-EN (Full English Index)
+├── 📍 Navigation-ZH (完整中文索引)
+│
+├── 📚 Core Documentation (en-README, en-ARCHITECTURE, en-API, etc.)
+├── 🏗️ Architecture & Design (en-architecture-*)
+├── 🔌 APIs & Bindings (en-CORE_API, en-PYCORE_RUST_API, en-RSCORE_API)
+├── ⚙️ Configuration (en-CONFIG_SCHEMA, en-ID_LEASE_SYSTEM)
+├── 🎯 Features (en-features-*)
+├── 🔧 Guides & Tutorials (en-guides-*)
+├── 🎨 Plugin Development (en-plugins-*)
+├── 📦 Releases (en-releases-*)
+├── 📊 Technical Reports (en-reports-*)
+└── 📋 Internal Resources (en-internal-*)
+```
+
+---
+
+## 🚀 Getting Started in 3 Steps
+
+| Step | Action | Link |
+|------|--------|------|
+| **1️⃣ Install** | Follow installation guide for your platform | [README](en-README) |
+| **2️⃣ Run** | Start the demo and explore the UI | [Quick Start](en-QUICK_START) |
+| **3️⃣ Learn** | Choose your path and dive into documentation | See [Roles](#-choose-your-path) above |
+
+---
+
+## 🌐 Navigation & Support
+
+### Full Documentation Index
+- **[English Navigation](Navigation-EN)** — Complete guide to all English documentation
+- **[中文导航](Navigation-ZH)** — 完整的中文文档导航
+
+### Community & Support
+- 🐙 [GitHub Repository](https://github.com/opensynaptic/opensynaptic) — Source code and issues
+- 💬 [Discussions](https://github.com/opensynaptic/opensynaptic/discussions) — Ask questions and share ideas
+- 🐛 [Issue Tracker](https://github.com/opensynaptic/opensynaptic/issues) — Report bugs and request features
+
+### Project Status
+- ✅ Latest version: **v1.1.0**
+- ✅ License: **MIT**
+- ✅ Languages: **English & 中文**
+- ✅ Platforms: **Windows, Linux, macOS**
 
 ---
 
 <div align="center">
 
-**[🔍 Search the Wiki](#)** | **[📖 View All Pages](#)** | **[🔧 Edit & Contribute](#)**
+**Made with ❤️ for the IoT community**
 
-*OpenSynaptic — IoT Protocol Stack for the Modern Era*
+[⬆ Back to top](#-opensynaptic-wiki)
 
 </div>

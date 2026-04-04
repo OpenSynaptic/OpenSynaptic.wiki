@@ -192,7 +192,7 @@ language: zh
 
 中文文档中的相对链接需要调整：
 - 英文：`../README.md` → 中文：`../../zh/README.md`
-- 跨语言链接：`[English](zh-README) | [中文](zh-README)`
+- 跨语言链接：`[English](README) | [中文](README)`
 
 ### 3. 代码示例
 

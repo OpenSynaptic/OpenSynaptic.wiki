@@ -6,7 +6,7 @@ language: zh
 
 # Config.json 架构参考
 
-**语言**: [English](zh-CONFIG_SCHEMA) | [中文](zh-CONFIG_SCHEMA)
+**语言**: [English](CONFIG_SCHEMA) | [中文](CONFIG_SCHEMA)
 
 `Config.json` 位于项目根目录，是**所有运行时行为的单一信息源**。  
 `OSContext` 通过从 `__file__` 向上遍历直到找到文件来自动检测它。
@@ -300,5 +300,5 @@ python -u src/main.py config-set engine_settings.precision 3
 
 ---
 
-**语言**: [English](zh-CONFIG_SCHEMA) | [中文](zh-CONFIG_SCHEMA)  
+**语言**: [English](CONFIG_SCHEMA) | [中文](CONFIG_SCHEMA)  
 **最后更新**: 2026-04-04

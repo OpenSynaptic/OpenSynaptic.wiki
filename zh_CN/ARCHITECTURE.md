@@ -6,10 +6,10 @@ language: zh
 
 # OpenSynaptic 系统架构
 
-**语言**: [English (英文)](zh-ARCHITECTURE) | [中文](zh-ARCHITECTURE)  
+**语言**: [English (英文)](ARCHITECTURE) | [中文](ARCHITECTURE)  
 **最后更新**: 2026-04-04
 
-> **注意**: 这是 [英文版ARCHITECTURE.md](zh-ARCHITECTURE) 的中文翻译总结。关于详细的架构分析，请参考英文原文。
+> **注意**: 这是 [英文版ARCHITECTURE.md](ARCHITECTURE) 的中文翻译总结。关于详细的架构分析，请参考英文原文。
 
 ---
 
@@ -163,7 +163,7 @@ OpenSynaptic 支持**双后端架构**：
 }
 ```
 
-详见 [CONFIG_SCHEMA.md](zh-CONFIG_SCHEMA)。
+详见 [CONFIG_SCHEMA.md](CONFIG_SCHEMA)。
 
 ---
 
@@ -236,19 +236,19 @@ libraries/
 1. 在 `src/opensynaptic/services/transporters/drivers/` 创建驱动程序
 2. 实现 `BaseTransporter` 接口
 3. 在 Config.json 中注册
-4. 详见 [TRANSPORTER_PLUGIN.md](zh-TRANSPORTER_PLUGIN)
+4. 详见 [TRANSPORTER_PLUGIN.md](TRANSPORTER_PLUGIN)
 
 ### 添加新功能
 1. 在 `plugins/` 中创建插件
 2. 遵循 `ServiceManager` 生命周期合约
 3. 声明配置需求和依赖
-4. 详见 [PLUGIN_DEVELOPMENT_SPECIFICATION_2026.md](zh-plugins-PLUGIN_DEVELOPMENT_SPECIFICATION_2026)
+4. 详见 [PLUGIN_DEVELOPMENT_SPECIFICATION_2026.md](plugins-PLUGIN_DEVELOPMENT_SPECIFICATION_2026)
 
 ### 添加新后端
 1. 在 `opensynaptic_rscore/` 中实现 Rust 核心
 2. 导出 FFI 接口
 3. 在 `coremanager.py` 中注册选择逻辑
-4. 详见 [RSCORE_API.md](zh-RSCORE_API)
+4. 详见 [RSCORE_API.md](RSCORE_API)
 
 ---
 
@@ -267,12 +267,12 @@ libraries/
 
 ## 下一步 - Next Steps
 
-- [API.md](zh-API) - 了解公共 API
-- [CONFIG_SCHEMA.md](zh-CONFIG_SCHEMA) - 配置详解
-- [PLUGIN_DEVELOPMENT_SPECIFICATION_2026.md](zh-plugins-PLUGIN_DEVELOPMENT_SPECIFICATION_2026) - 插件开发
-- [TRANSPORTER_PLUGIN.md](zh-TRANSPORTER_PLUGIN) - 创建自定义传输
+- [API.md](API) - 了解公共 API
+- [CONFIG_SCHEMA.md](CONFIG_SCHEMA) - 配置详解
+- [PLUGIN_DEVELOPMENT_SPECIFICATION_2026.md](plugins-PLUGIN_DEVELOPMENT_SPECIFICATION_2026) - 插件开发
+- [TRANSPORTER_PLUGIN.md](TRANSPORTER_PLUGIN) - 创建自定义传输
 
 ---
 
-**语言**: [English (英文)](zh-ARCHITECTURE) | [中文](zh-ARCHITECTURE)  
+**语言**: [English (英文)](ARCHITECTURE) | [中文](ARCHITECTURE)  
 **最后更新**: 2026-04-04

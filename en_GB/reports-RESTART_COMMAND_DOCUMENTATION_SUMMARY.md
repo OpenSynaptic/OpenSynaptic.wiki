@@ -12,7 +12,7 @@ Successfully integrated comprehensive documentation for the new `os-node restart
 ## Files Modified
 
 ### 1. **Root Documentation**
-- **[README.md](en-README)** (Main Hub)
+- **[README.md](README)** (Main Hub)
   - Updated "Command Categories" section to include `restart`
   - Added `restart` command to the "All Commands" table with description
   - Location: Lines 395, 405
@@ -113,7 +113,7 @@ os-node restart --graceful --timeout 15 --host 192.168.1.100 --port 9090
 ## How to Use This Guide
 
 ### For Quick Learning
-1. Read the summary in [README.md](en-README) line 405
+1. Read the summary in [README.md](README) line 405
 2. Try basic example: `os-node restart --graceful`
 3. Check CLI examples in [src/opensynaptic/CLI/README.md](src-opensynaptic-CLI-README)
 
@@ -138,10 +138,10 @@ os-node restart --graceful --timeout 15 --host 192.168.1.100 --port 9090
 All guides properly link to related documents:
 
 ```markdown
-- [README.md](en-README) – CLI Quick Reference
+- [README.md](README) – CLI Quick Reference
 - [src/opensynaptic/CLI/README.md](src-opensynaptic-CLI-README) – Detailed CLI Examples
-- [ARCHITECTURE.md](en-ARCHITECTURE) – System Architecture
-- [CONFIG_SCHEMA.md](en-CONFIG_SCHEMA) – Configuration Reference
+- [ARCHITECTURE.md](ARCHITECTURE) – System Architecture
+- [CONFIG_SCHEMA.md](CONFIG_SCHEMA) – Configuration Reference
 ```
 
 ## Future Enhancements

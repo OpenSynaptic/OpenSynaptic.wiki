@@ -431,7 +431,7 @@ A：错误记录到 `os_log` 并打印到终端 B。检查 Config.json 有效性
 
 ## 另请参阅
 
-- [README.md](zh-README) – CLI 快速参考
+- [README.md](README) – CLI 快速参考
 - [src/opensynaptic/CLI/README.md](src-opensynaptic-CLI-README) – 详细 CLI 示例
-- [ARCHITECTURE.md](zh-ARCHITECTURE) – 系统架构
-- [CONFIG_SCHEMA.md](zh-CONFIG_SCHEMA) – 配置参考
+- [ARCHITECTURE.md](ARCHITECTURE) – 系统架构
+- [CONFIG_SCHEMA.md](CONFIG_SCHEMA) – 配置参考

@@ -6,15 +6,15 @@ language: zh
 
 # OpenSynaptic API 参考
 
-**语言**: [English](zh-API) | [中文](zh-API)  
+**语言**: [English](API) | [中文](API)  
 **最后更新**: 2026-04-04
 
 当前在存储库中实现的 API 和服务合约。
 
 > **深度参考**：
-> - [`CORE_API.md`](zh-CORE_API) - 核心 API 选择和加载器参考
-> - [`CONFIG_SCHEMA.md`](zh-CONFIG_SCHEMA) - `Config.json` 架构参考
-> - [`TRANSPORTER_PLUGIN.md`](zh-TRANSPORTER_PLUGIN)（英文）- 如何添加新的传输器驱动程序
+> - [`CORE_API.md`](CORE_API) - 核心 API 选择和加载器参考
+> - [`CONFIG_SCHEMA.md`](CONFIG_SCHEMA) - `Config.json` 架构参考
+> - [`TRANSPORTER_PLUGIN.md`](TRANSPORTER_PLUGIN)（英文）- 如何添加新的传输器驱动程序
 
 ---
 
@@ -264,11 +264,11 @@ node = OpenSynaptic()
 
 ## 更多信息
 
-- [CORE_API.md](zh-CORE_API) - 核心加载和选择
-- [CONFIG_SCHEMA.md](zh-CONFIG_SCHEMA) - 配置参考
-- [/ARCHITECTURE.md](zh-ARCHITECTURE) - 完整架构
+- [CORE_API.md](CORE_API) - 核心加载和选择
+- [CONFIG_SCHEMA.md](CONFIG_SCHEMA) - 配置参考
+- [/ARCHITECTURE.md](ARCHITECTURE) - 完整架构
 
 ---
 
-**语言**: [English](zh-API) | [中文](zh-API)  
+**语言**: [English](API) | [中文](API)  
 **最后更新**: 2026-04-04
